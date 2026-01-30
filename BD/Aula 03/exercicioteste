@@ -1,0 +1,69 @@
+SELECT * FROM pedidos WHERE status = "entregue";/*procurar os status que foram entregues*/
+
+SELECT * FROM pedidos WHERE status <> "entregue"; /*diferente de entregue */
+
+SELECT * FROM pedidos WHERE quantidade >= 10; /* todos os pedidos maiores de 10*/
+
+SELECT * FROM pedidos WHERE quantidade >= 10 AND status = "entregue"; /* numero de pedidos maiores que 10, e o que possuem
+o status como entregue */
+
+SELECT * FROM pedidos WHERE produto = "leite" OR produto = "café"; /* todos os pedidos que são leite ou café 
+*/
+
+SELECT * FROM pedidos ORDER BY cliente_nome ASC; /*listar todos os clientes em ordem crescente */
+
+SELECT * FROM pedidos ORDER BY cliente_nome DESC; /*listar todos os clientes em ordem decrescente */
+
+SELECT * FROM pedidos ORDER BY quantidade ASC; /*listar todos os pedidos em quantidade crescente */
+
+SELECT * FROM pedidos
+WHERE status = "entregue"
+ORDER BY cliente_nome ASC;
+
+SELECT * FROM pedidos
+ORDER BY quantidade DESC;
+
+SELECT * FROM pedidos
+ORDER BY quantidade DESC
+LIMIT 5; /*listar os 5 pedidos em ordem decrescente */
+
+SELECT * FROM pedidos
+ORDER BY id ASC
+LIMIT 5;
+
+SELECT * FROM pedidos
+ORDER BY id ASC
+LIMIT 5 OFFSET 0;
+
+SELECT * FROM pedidos
+ORDER BY id ASC
+LIMIT 5 OFFSET 5; /* repaginando de 5 em 5 pedidos */
+
+SELECT cliente_nome AS "Nome do Cliente" FROM
+pedidos
+ORDER BY id ASC
+LIMIT 5 OFFSET 10; /*Só vai aparecer uma coluna nesse select */
+
+SELECT 
+cliente_nome AS "Nome do Cliente",
+data_pedido AS "Data do Pedido",
+status AS "Status"
+FROM pedidos
+ORDER BY id ASC
+LIMIT 5 OFFSET 10; /*3 colunas, criar um apelido para uma coluna */
+
+SELECT * FROM pedidos
+WHERE data_pedido 
+BETWEEN "2025-08-01" AND "2025-08-31"; /* tem a mesma função do where, que é buscar, entre uma data e outra*/
+
+SELECT * FROM pedidos
+WHERE cliente_nome LIKE "Brun%"; /*irá puxar tudo que tem Brun*/
+
+SELECT * FROM pedidos
+WHERE produto IN ("arroz", "cafe", "farinha"); /*irá executar todos os registros que tem esses produtos */
+
+
+
+
+
+

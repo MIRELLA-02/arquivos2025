@@ -1,0 +1,674 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756465981850
+  modified: 1756465981850
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_2364a718b060456f8274086199c7b4c0
+      created: 1756466409597
+      modified: 1756466409597
+      sortKey: -1756466409597
+      description: ""
+    children:
+      - name: Usuarios
+        meta:
+          id: fld_0bc69825b83c4885bc2a42e56bd277df
+          created: 1756466466394
+          modified: 1756466466394
+          sortKey: -1756466466394
+          description: ""
+  - name: Livros
+    meta:
+      id: fld_90a9233edfdb4beab87243d5d7d7f0af
+      created: 1756476790672
+      modified: 1756476790672
+      sortKey: -1756476790672
+      description: ""
+  - name: Escola
+    meta:
+      id: fld_afbcd391dbd84511a5914e88f9aea01b
+      created: 1757070985034
+      modified: 1757070985034
+      sortKey: -1757070985034
+      description: ""
+    children:
+      - name: Professores
+        meta:
+          id: fld_69da8e589b2d49e19c27069c8524e03b
+          created: 1757071522695
+          modified: 1757071522695
+          sortKey: -1757071522695
+          description: ""
+        children:
+          - url: http://localhost:3000/professor
+            name: Cadastrar
+            meta:
+              id: req_44ffd34c51634927ab2f872c9f72143a
+              created: 1757071559471
+              modified: 1757081525280
+              isPrivate: false
+              description: ""
+              sortKey: -1757071559471
+            method: POST
+            body:
+              mimeType: application/json
+              text: |2
+                 [
+                    {
+                        "id": "123",
+                        "nome":"Eliana Sambo",
+                        "email":"elianamachado@portalsesisp.org.br",
+                        "telefone": "(19)99800-3456"
+                    
+                    },
+                    {
+                       "id": "456",
+                        "nome":"Edilaine Souza",
+                        "email":"edilaineoliveira@portalsesisp.org.br",
+                        "telefone": "(19)9235-8907"
+                    }
+                ]
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/professores
+            name: Listar
+            meta:
+              id: req_36a95d45510a4d4d87d00afb111f17be
+              created: 1757071564865
+              modified: 1757081555592
+              isPrivate: false
+              description: ""
+              sortKey: -1757071564865
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/professores/123
+            name: Buscar
+            meta:
+              id: req_2ea3dedda4d54fa2a25b59d07fcdc13c
+              created: 1757071610313
+              modified: 1757081585369
+              isPrivate: false
+              description: ""
+              sortKey: -1757071610313
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/professor
+            name: Alterar
+            meta:
+              id: req_3af6732bb9184490b62dca278a85f7e0
+              created: 1757071619742
+              modified: 1757081873332
+              isPrivate: false
+              description: ""
+              sortKey: -1757071619742
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |2-
+                    {
+                        "id": "123",
+                        "nome":"Eliana Sambo",
+                        "email":"elianamachado@portalsesisp.org.br",
+                        "telefone": "(19)99800-3456"
+                				}   
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/professor/123
+            name: Atualizar
+            meta:
+              id: req_59fa3fefd2a34c5cbcfa7e1cf789fa98
+              created: 1757071645140
+              modified: 1757082549034
+              isPrivate: false
+              description: ""
+              sortKey: -1757071645140
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: "{
+
+                \\ 
+
+                \        \"nome\":\"Eliana 1234 Machado\"
+
+                \ \ 
+
+                \   \ 
+
+                \    }
+
+                \    "
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/professor/456
+            name: Apagar
+            meta:
+              id: req_20dd080ccf6d4e2980361ac720973047
+              created: 1757071660053
+              modified: 1757081915299
+              isPrivate: false
+              description: ""
+              sortKey: -1757071632441
+            method: DELETE
+            body:
+              mimeType: application/json
+              text: |2-
+                 {
+                       "id": "456",
+                        "nome":"Edilaine Souza",
+                        "email":"edilaineoliveira@portalsesisp.org.br",
+                        "telefone": "(19)9235-8907"
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Disciplinas
+        meta:
+          id: fld_ec5bb81eca0941e3b8a5aa5d33f982f1
+          created: 1757072185850
+          modified: 1757072185850
+          sortKey: -1757072185850
+          description: ""
+        children:
+          - url: http://localhost:3000/disciplina
+            name: Cadastrar
+            meta:
+              id: req_9d7d6230bfac4dcbbc5e93e4683b5dd5
+              created: 1757072189359
+              modified: 1757082138128
+              isPrivate: false
+              description: ""
+              sortKey: -1757072189359
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                [
+                    {
+                        "id": "123",
+                        "nome":"Portugues",
+                        "professor_id":"456"
+                        
+                    },
+                    {
+                       "id": "456", 
+                        "nome":"Ciencias",
+                        "professor_id":"123"
+                       
+                    }
+                ]
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/disciplinas
+            name: Listar
+            meta:
+              id: req_8db4a1dd31e243459c8745c64e6566f7
+              created: 1757072225531
+              modified: 1757082168614
+              isPrivate: false
+              description: ""
+              sortKey: -1757072225531
+            method: GET
+            body:
+              mimeType: application/json
+              text: |-
+                [
+                    {
+                        "id": "123",
+                        "nome":"Portugues",
+                        "professor_id":"456"
+                        
+                    },
+                    {
+                       "id": "456", 
+                        "nome":"Ciencias",
+                        "professor_id":"123"
+                       
+                    }
+                ]
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/disciplinas/123
+            name: Buscar
+            meta:
+              id: req_18f208a7360b4682922933ceaa253293
+              created: 1757072234970
+              modified: 1757082208524
+              isPrivate: false
+              description: ""
+              sortKey: -1757072234970
+            method: GET
+            body:
+              mimeType: application/json
+              text: |-
+                [
+                    {
+                        "id": "123",
+                        "nome":"Portugues",
+                        "professor_id":"456"
+                        
+                    },
+                    {
+                       "id": "456", 
+                        "nome":"Ciencias",
+                        "professor_id":"123"
+                       
+                    }
+                ]
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/disciplina
+            name: Alterar
+            meta:
+              id: req_f8ac2b023b304ad2b588092e41067aab
+              created: 1757072248723
+              modified: 1757082241597
+              isPrivate: false
+              description: ""
+              sortKey: -1757072248723
+            method: PUT
+            body:
+              mimeType: application/json
+              text: " {
+
+                \        \"id\": \"123\",
+
+                \        \"nome\":\"Historia\",
+
+                \        \"professor_id\":\"456\"
+
+                \       \ 
+
+                \    }
+
+                \   "
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/professor/123
+            name: Atualizar
+            meta:
+              id: req_1aa9221735464ee3aa7bf5ae18f9dd5e
+              created: 1757072264798
+              modified: 1757082279483
+              isPrivate: false
+              description: ""
+              sortKey: -1757072264798
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                [
+                    {
+                        "id": "123",
+                        "nome":"Portugues",
+                        "professor_id":"456"
+                        
+                    },
+                    {
+                       "id": "456", 
+                        "nome":"Ciencias",
+                        "professor_id":"123"
+                       
+                    }
+                ]
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/disciplina/456
+            name: Apagar
+            meta:
+              id: req_68212ffb879944f791a5ac0c605e1847
+              created: 1757072364129
+              modified: 1757082456473
+              isPrivate: false
+              description: ""
+              sortKey: -1757072364129
+            method: DELETE
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Turmas
+        meta:
+          id: fld_2e5dd4a471d742728ba5ae3da03f1e2f
+          created: 1757072411086
+          modified: 1757072411086
+          sortKey: -1757072411086
+          description: ""
+        children:
+          - url: http://localhost:3000/turma
+            name: Cadastrar
+            meta:
+              id: req_7a8a7272550041b289a3711fe560c037
+              created: 1757072498130
+              modified: 1757090871370
+              isPrivate: false
+              description: ""
+              sortKey: -1757072498130
+            method: POST
+            body:
+              mimeType: application/json
+              text: |2-
+                
+                    {
+                        "id": "789",
+                        "nome":"A",
+                        "periodo": "Manha"
+                    
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/turmas
+            name: Listar
+            meta:
+              id: req_b4433cdfe2044cebbe801d5c4ae5f745
+              created: 1757072509423
+              modified: 1757090536797
+              isPrivate: false
+              description: ""
+              sortKey: -1757072509423
+            method: GET
+            body:
+              mimeType: application/json
+              text: |-
+                [
+                    {
+                        "id": "123",
+                        "nome":"A",
+                        "periodo": "Manha"
+                    
+                    },
+                    {
+                       "id": "456",
+                        "nome":"B",
+                        "periodo": "Noite"
+                    }
+                ]
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/turmas/123
+            name: Buscar
+            meta:
+              id: req_2a52ae9194e44ebf823c0e29daed490b
+              created: 1757072519223
+              modified: 1757090555664
+              isPrivate: false
+              description: ""
+              sortKey: -1757072519223
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/turma
+            name: Alterar
+            meta:
+              id: req_d4a19e8b80744d579879edde8e2e70bc
+              created: 1757072527123
+              modified: 1757091145115
+              isPrivate: false
+              description: ""
+              sortKey: -1757072527123
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                        "id": "123",
+                        "nome":"C",
+                        "periodo": "Manha"
+                	
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/turma/123
+            name: Atualizar
+            meta:
+              id: req_f452c295a96347b0809c21e3b7cdb5a4
+              created: 1757072546969
+              modified: 1757091631915
+              isPrivate: false
+              description: ""
+              sortKey: -1757072546969
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                [
+                	{
+                        "id": "123",
+                        "nome":"A",
+                        "periodo": "Tarde"
+                    
+                    },
+                    {
+                       "id": "456",
+                        "nome":"B",
+                        "periodo": "Noite"
+                    }
+                ]
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/turma/456
+            name: Apagar
+            meta:
+              id: req_d15fde0878844db3832fdb0ca85967ac
+              created: 1757072560045
+              modified: 1757091224500
+              isPrivate: false
+              description: ""
+              sortKey: -1757072560045
+            method: DELETE
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466013789
+    modified: 1756466013789
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466013644
+    modified: 1756466013644
+    isPrivate: false

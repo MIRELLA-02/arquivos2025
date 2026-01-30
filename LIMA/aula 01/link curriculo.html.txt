@@ -1,0 +1,47 @@
+html> <!---->
+<head> <!--Cabeçalho-->
+<title> 
+SESI/SENAI - 2025
+</title> <!--Termina Titulo-->
+</head> <!--Termina Titulo-->
+<body bgcolor = "#FFB6C1"> <!--Corpo da pagina-->
+
+<center> <h1><font color = "#C71585" size = "5" >Mirella Brolezi de Oliveira
+<br> 
+Contato = (19) 99999-9999
+
+
+</font> 
+</h1> 
+</center>
+
+
+<hr color = "#A0522D"> <!--Linha na horizontal-->
+<p> <font face = "Bell MT" color = "#000000" size = "5"> E<p> <font face = "Sou estudante do SESI Waldir Beira 356, com 16 anos, atualmente atuando na Imobiliária Lucem. Curso a área de Tecnologia da Informação com foco em desenvolvimento de sistemas, além de estudar inglês e ser fluente em espanhol. Participei de projetos escolares como o Comitê da Nutrição e o Bibliolíder, onde desenvolvi habilidades como responsabilidade e colaboração. Sou determinada, dedicada e comprometida com meus objetivos"
+
+<hr color = "#A0522D">
+
+<ul>
+<li> Linguagem de marcação 
+<br><img src = "https://assets.dio.me/KIB4e7fwhVU94MMah6xDHgvxzGrXpEIRnyWjIyKjFDw/f:webp/q:80/L2FydGljbGVzL2NvdmVyL2U5NmFlNDdhLTc0Y2ItNDk5ZS05NzgwLTkxNzg0YTQyOWI0Yy5wbmc" width ="300" height "300">
+</li>
+
+<li> Banco de Dados
+<br> <img src = "https://flowti.com.br/storage/blog/1318532023022463f8b93d47e36.png" width = "300" height "300">
+</li>
+
+<li>Programação Back end I
+<br><img src = "https://www.freelancermap.com/blog/wp-content/uploads/2021/03/perfil-desenvolvedor-back-end.png" width = "300" height = "300">
+</li>
+
+<li> Projetos de Software I
+<br><img src = "https://artia.com/wp-content/uploads/2024/02/Etapas-do-SDLC-1.png" width = "300" height = "300">
+</li>
+
+</hr>
+</ul>
+
+
+
+</body>
+</html>

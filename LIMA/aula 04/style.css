@@ -1,0 +1,71 @@
+body{
+    background: url(fundo.jpg!d)no-repeat;/*Imagem de fundo sem repetir */
+    background-size:cover; /*Espaço ocupado na tela */
+    margin:0;
+    padding:0;
+    color:white;
+}
+header{
+    background-color: #873f1c;
+    color:beige;
+    padding: 10px 0;
+    text-align: center;
+}
+
+header h1{
+    margin: 0;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul a{
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li{
+    display:inline;
+    margin:0 10px;
+}
+
+.banner{
+    background: url(gif.gif) no-repeat;
+    background-size: cover;
+    padding: 180px 0;
+    text-align: center;
+    color:rgb(249, 236, 127)
+}
+
+.bannerh2{
+    font-size: 35px;
+}
+
+section{
+    padding:20px;
+    margin: 0 10px;
+}
+
+.cartao{
+    border: 1px solid #84551f;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: inline-block;
+    width: 200px;
+    vertical-align: top;
+    background-color: rgba(100, 60, 27, 0.8);
+    box-shadow: 0 10px 15px;
+    transition: transform 0,3s ease, box-shadow 0,3s,ease;
+}
+
+.cartao:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0,3);
+}
+
+.cartao img{
+    width: 100%;
+    border-radius: 8px;
+}

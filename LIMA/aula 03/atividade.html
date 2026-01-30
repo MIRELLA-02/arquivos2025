@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <body>
+   <h2> Formulário </h2>
+    <hr>
+    <br> 
+    <fieldset>
+
+        <legend> Dados Pessoais </legend>
+         <label for = "Nome"> Nome: </label>
+        <input type = "text" id ="Nome" placeholder ="Insira seu nome" requeired />
+
+        <p>
+        <label for = "Endereco"> Endereço: </label>
+        <input type = "text" id = "Endereco" required/>
+        </p>
+
+        <p>
+        <label for = "Cidade"> Cidade: </label>
+        <input type = "text" id = "Cidade" required/>
+        </p>
+
+        <p>
+            <label for = "Estado"> Estado: </label>
+            <select id = "Estado">
+                    <option> São Paulo</option>
+                    <option> Minas Gerais</option>
+                    <option> Rio de Janeiro</option>
+                    <option> Santa Catarina</option>
+                    <option> Maranhão</option>
+                    <option> Goiás </option>
+                    <option> Pernambuco</option>
+                </select>
+         </fieldset>
+
+         <fieldset>
+            <legend> Dados Profissionais</legend>
+            <legend> Natureza do Cargo</legend>
+             <input type = "radio" id = "geren" name = "Natureza do Cargo"/>
+            <label for = "mgeren"> Gerência</label>
+           <input type = "radio" id = "finan" name = "Natureza do Cargo"/>
+            <label for = "mgeren"> Financeiro</label>
+            <input type = "radio" id = "recep" name = "Natureza do Cargo"/>
+            <label for = "mgeren"> Recepção</label>
+            <input type = "radio" id = "adm" name = "Natureza do Cargo"/>
+            <label for = "mgeren"> Administrativo</label>
+            <input type = "radio" id = "jud" name = "Natureza do Cargo"/>
+            <label for = "mgeren"> Jurídico</label>
+
+            <p>
+             <legend> Área de Interesse </legend>
+              <input type = "checkbox" id = "comp" name = "Área de Interesse"/>
+            <label for = "mgeren"> Computação</label>
+             <input type = "checkbox" id = "bio" name = "Área de Interesse"/>
+            <label for = "mgeren"> Biologia</label>
+             <input type = "checkbox" id = "meioamb" name = "Área de Interesse"/>
+            <label for = "mgeren"> Meio Ambiente</label>
+             <input type = "checkbox" id = "enge" name = "Área de Interesse"/>
+            <label for = "mgeren"> Engenharia</label>
+             <input type = "checkbox" id = "hist" name = "Área de Interesse"/>
+            <label for = "mgeren"> História</label>
+            </p>
+           
+             <p>
+            <label for = "info"> Mini Currículo: </label>
+            <textarea id = "info"></textarea>
+            </p>
+
+            <p>
+                <input type =  "reset" value = "Limpar " />
+                <button onclick = "enviar()"> Enviar </button>
+                <script>
+                    function enviar (){
+                        alert ("Dados enviados com sucesso")
+                    }
+                </script>
+            </p>
+           
+           
+           
+         </fieldset>
+    <form action ="" method ="">
+        
+
+       
+        

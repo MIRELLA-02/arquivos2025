@@ -1,0 +1,32 @@
+<html> <!---->
+<head> <!--Cabeçalho-->
+<title> 
+SESI/SENAI - 2025
+</title> <!--Termina Titulo-->
+</head> <!--Termina Titulo-->
+<body bgcolor = "#FFE4E1"> <!--Corpo da pagina-->
+
+<center> <h1><font color = "#C71585" size = "5" >Mirella Brolezi de Oliveira
+<br> 
+Contato = (19) 99999-9999
+</font> 
+</h1> 
+</center>
+
+
+<hr color = "#A0522D"> <!--Linha na horizontal-->
+<center>
+<br><img src = "minhafoto.jpg" width ="200" height "150">
+</center>
+<hr color = "#A0522D"> <!--Linha na horizontal-->
+
+<p> <font face = "Cooper Black" color = "#C71585" size = "5"> 
+<center>
+<li> Sobre mim:
+<center>
+<center> 
+<p> <font face = "Bell MT" color = "#000000" size = "5"> 
+Tenho 16 anos,estudante do SESI Waldir Beira 356, atualmente trabalhando na Imobiliária Lucem. Curso a área de Tecnologia da Informação com foco em desenvolvimento de sistemas, além de estudar inglês e ser fluente em espanhol. Participei de projetos escolares como o Comitê da Nutrição e o Bibliolíder, onde desenvolvi habilidades como responsabilidade e colaboração. Sou determinada, dedicada e comprometida com meus objetivos
+</center>
+</body>
+</html>

@@ -1,0 +1,59 @@
+SELECT *, (quantidade * preco_unitario) FROM pedidos;
+
+SELECT *, 
+(quantidade * preco_unitario) AS "valor_final"
+FROM pedidos;
+
+SELECT *, 
+(quantidade * preco_unitario) AS "valor_final"
+FROM pedidos
+WHERE
+MONTH(data_pedido) = 3;
+
+SELECT *, 
+(quantidade * preco_unitario) AS "valor_final"
+FROM pedidos
+WHERE
+MONTH(data_pedido) = 3
+AND
+DAY(data_pedido) = 10;
+
+SELECT SUM(quantidade) FROM pedidos;
+
+SELECT 
+SUM(quantidade) AS "quantidade_total",
+SUM(quantidade * preco_unitario) AS "faturamento",
+AVG(quantidade * preco_unitario) AS "preco_medio"
+FROM pedidos;
+
+SELECT 
+SUM(quantidade) AS "quantidade_total",
+SUM(quantidade * preco_unitario) AS "faturamento",
+AVG(quantidade * preco_unitario) AS "preco_medio"
+FROM pedidos
+WHERE produto = "arroz";
+
+SELECT 
+SUM(quantidade) AS "quantidade_total",
+SUM(quantidade * preco_unitario) AS "faturamento",
+AVG(quantidade * preco_unitario) AS "preco_medio",
+MAX(quantidade * preco_unitario) AS "maior_venda",
+MIN(quantidade * preco_unitario) AS "menor_venda"
+FROM pedidos
+WHERE produto = "arroz";
+
+SELECT COUNT (*) FROM pedidos; /*contar registros de uma tabela*/
+
+SELECT COUNT(*) 
+FROM pedidos
+WHERE status = "cancelado";
+
+SELECT COUNT(produto) FROM pedidos;
+
+SELECT COUNT(DISTINCT produto) FROM pedidos;
+
+SELECT CONCAT(id, cliente_nome) FROM pedidos;
+
+SELECT CONCAT(id, "-", cliente_nome) FROM pedidos;
+
+SELECT CONCAT(id, "-", UPPER(cliente_nome)) FROM pedidos;

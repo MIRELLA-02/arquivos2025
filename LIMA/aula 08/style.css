@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizzing: border-box;
+}
+
+body{
+    font-family: Felix Titiling;
+   /*linha vertical*/ line-height: 1.6;
+   background-color: rgb(170, 229, 238);
+}
+
+header{
+    background-color: rgb(195, 13, 134);
+    color: rgb(155, 231, 231);
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1{
+    margin-bottom: 0.3rem;
+}
+
+nav ul li{
+    display: inline;
+    margin: 0 10px;
+
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+}
+nav ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover{
+    color: rgb(41, 173, 234);
+    cursor: pointer;
+}
+
+section {
+    padding: 2rem;
+    margin: 1rem;
+    background: #a1d7fe;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container{
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h2{
+    margin-bottom: 1rem;
+}
+
+ .sobre-mim{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+}
+
+.foto-perfil{
+    width: 200px;
+    height: 300px;
+    border-radius: 0%;
+    object-fit:cover;
+    border: 4px solid #6ab0fc;
+}
+.foto-personagens{
+    width: 120px;
+    height: 120px;
+    border-radius: 0%;
+    object-fit:cover;
+}
+
+.sobre-sinopse{
+    flex: 1;
+}
+
+.sobre-trailer h2{
+    margin-bottom: 0.5rem;
+}
+
+.sobre-elenco p{
+    font-size: 1rem;
+    color: #23324a;
+}
+
+.cards{
+    display: flex;
+    gap: 1rem;
+}
+
+.card{
+    background:radial-gradient(circle, rgba(250,250,250,0.9)0%, rgba(245, 80, 165, 0.6)50%, rgba(0,0,0,0.2)100%);
+    border-radius: 8px;
+    padding: 1rem;
+    width: 100%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(254, 63, 181, 0.666);
+}
+
+.hobby i{
+    font-size: 2rem;
+    color: rgb(138, 137, 113);
+}

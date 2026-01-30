@@ -1,0 +1,31 @@
+{
+  "name": "cantinaescolar",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "aws-ssl-profiles": "^1.1.2",
+    "cors": "^2.8.5",
+    "denque": "^2.1.0",
+    "express": "^5.1.0",
+    "generate-function": "^2.3.1",
+    "iconv-lite": "^0.7.0",
+    "is-property": "^1.0.2",
+    "long": "^5.3.2",
+    "lru-cache": "^7.18.3",
+    "lru.min": "^1.1.3",
+    "mysql2": "^3.15.3",
+    "named-placeholders": "^1.1.3",
+    "object-assign": "^4.1.1",
+    "safer-buffer": "^2.1.2",
+    "seq-queue": "^0.0.5",
+    "sqlstring": "^2.3.3",
+    "vary": "^1.1.2"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "Mirella Brolezi",
+  "license": "ISC",
+  "description": ""
+}

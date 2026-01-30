@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    width: 100vw;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+header{
+    width: 100vw;
+    height: 10vh;
+    background-color: rgb(228, 231, 153);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px;
+}
+
+header i {
+    color: #f5f24e;
+    display: none!important;
+}
+
+ ul{
+    list-style: none;
+}
+
+header ul li{
+    color: #f6ea6f;
+    display: inline;
+    margin-left: 10px;
+}
+
+.container{
+    display: flex;
+}
+
+nav{
+    width: 200px;
+    height: 90vh;
+    background-color: rgb(213, 212, 146);
+}
+
+nav ul li{
+    width: 200px;
+    height: 30px;
+    color:rgb(1, 1, 1);
+    cursor: pointer;
+    transition: .2s;
+}
+
+nav ul li:hover{
+    background-color: rgb(241, 239, 86);
+}
+
+main{
+    height: fit-content;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    row-gap: 15px;
+    padding: 20px;
+}
+
+main .box{
+    width: 200px;
+    height: 250px;
+    background-color: rgb(219, 220, 146);
+    border-radius: 10px;
+}
+
+.box img{
+    width: 100%;
+    max-height: 70%;
+    border-radius: 10px 10px 0 0;
+}
+
+.box .info{
+    width: 100%;
+    max-height: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 0 10px;
+    gap: 10px;
+}
+
+.info button{
+    width: 80%;
+    align-self: center;
+    background-color: rgb(214, 233, 90);
+    color:black;
+    font-weight: bold;
+    border: none;
+    padding: 5px 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+@media(max-width: 700px){
+    header ul{
+        display: none;
+    }
+    header i{
+        display: block !important;
+    }
+
+    .container nav{
+        position:absolute;
+        top:0;
+        left: -200px;
+        height: 100vh;
+    }
+}
+
+.foto-stein{
+    width: 200px;
+    height: 200px;
+}
+
+section {
+    padding: 2rem;
+    margin: 1rem;
+    background: #eee96f;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
